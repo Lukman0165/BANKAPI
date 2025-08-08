@@ -1,0 +1,17 @@
+﻿using AutoMapper;
+using BankAPI.Models;
+using Microsoft.EntityFrameworkCore.Update.Internal;
+
+namespace BankAPI.Profiles
+{
+    public class AutomapperProfiles : Profile
+    {
+        public AutomapperProfiles()
+        {
+            CreateMap<RegisterNewAccountModel, Account>();
+            CreateMap<UpdateAccountModel, Account>();
+            CreateMap<Account, GetAccountModel>();
+            CreateMap<TransactionRequest, Transaction>();
+        }
+    }
+}
